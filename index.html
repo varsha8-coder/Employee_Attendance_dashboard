@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Attendance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Employee Attendance Dashboard</h1>
+    <div class="Attendance-box">
+        <label>Employee ID</label>
+        <input type="text" id="empId">
+        <label>Employee Name</label>
+        <input type="text" id="empName">
+        <label>Department</label>
+        <input type="text" id="department">
+        <label>Working Days</label>
+        <input type="number" id="workingDays">
+        <label>Present Days</label>
+        <input type="number" id="presentDays">
+        <label>Leave Days</label>
+        <input type="number" id="leaveDays">
+        <button onclick="addAttendance()">Submit</button>
+    </div>
+    <h2>Attendance Report</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Working Days</th>
+                <th>Present Days</th>
+                <th>Leave Days</th>
+                <th>Precentage</th>
+                <th>Precentage Status</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody">
+        </tbody>
+    </table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
